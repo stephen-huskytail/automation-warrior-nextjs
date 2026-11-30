@@ -31,7 +31,7 @@ const offers = [
   {
     name: "AI Agent Teams",
     badge: "Starter from $397/mo",
-    model: "5 or 10 AI agents · each with one job",
+    model: "3-month minimum, then month-to-month",
     description:
       "Teams of 5 or 10 AI agents, each with one job, working inside your tools and supported by our team.",
     bullets: [
