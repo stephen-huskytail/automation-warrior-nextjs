@@ -28,6 +28,20 @@ const offers = [
     href: "/ai-implementation",
     label: "Explore Implementation & Training",
   },
+  {
+    name: "AI Agent Teams",
+    badge: "Starter from $397/mo",
+    model: "3-month minimum, then month-to-month",
+    description:
+      "Teams of 5 or 10 AI agents, each with one job, working inside your tools and supported by our team.",
+    bullets: [
+      "Inbox and support triage",
+      "CRM upkeep",
+      "Content and blogging",
+    ],
+    href: "/agent-teams",
+    label: "Explore AI Agent Teams",
+  },
 ];
 export default function WaysToWorkSection() {
   return (
@@ -48,7 +62,7 @@ export default function WaysToWorkSection() {
                 practice.
               </p>
             </div>
-            <div className="service-column leadership-offers">
+            <div className="service-column three-col leadership-offers">
               {offers.map((offer, index) => (
                 <article
                   className="service-item-box product-card leadership-offer"
