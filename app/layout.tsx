@@ -18,12 +18,12 @@ const satoshi = localFont({
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://www.automationwarrior.ai"),
-  title: "Fractional CAIO & AI Consulting | Automation Warrior",
+  title: "AI Consulting & AI Agent Teams | Automation Warrior",
   description:
-    "Make AI work for your business. Fractional Chief AI Officer, AI consulting, implementation, and team development for 7–9 figure businesses.",
+    "Make AI work for your business. AI consulting, implementation, and team development for 7–9 figure businesses.",
   openGraph: {
     ...siteSocial,
-    title: "Fractional CAIO & AI Consulting | Automation Warrior",
+    title: "AI Consulting & AI Agent Teams | Automation Warrior",
     description:
       "AI leadership for 7–9 figure businesses. Build the strategy, systems, and team capabilities to grow your capacity with the team you have.",
     url: "https://www.automationwarrior.ai",
@@ -48,7 +48,7 @@ const organizationSchema = {
   logo: "https://www.automationwarrior.ai/images/bgBlack_1-removebg-preview-1.png",
   telephone: "+1-702-276-6921",
   description:
-    "Fractional Chief AI Officer, AI consulting, implementation, and team development for 7–9 figure businesses.",
+    "AI consulting, implementation, and team development for 7–9 figure businesses.",
   areaServed: "US",
   address: {
     "@type": "PostalAddress",
@@ -62,14 +62,6 @@ const organizationSchema = {
     url: "https://www.automationwarrior.ai/about",
   },
   makesOffer: [
-    {
-      "@type": "Offer",
-      itemOffered: {
-        "@type": "Service",
-        name: "Fractional CAIO (Chief AI Officer)",
-        url: "https://www.automationwarrior.ai/fractional-caio",
-      },
-    },
     {
       "@type": "Offer",
       itemOffered: {

@@ -1,21 +1,6 @@
 import Link from "next/link";
 const offers = [
   {
-    name: "Fractional Chief AI Officer",
-    badge: "Our flagship engagement",
-    model: "Ongoing leadership · monthly retainer",
-    description:
-      "An experienced AI leader working alongside your leadership team. Stephen owns the roadmap, guides investment decisions, and stays involved through implementation and adoption.",
-    bullets: [
-      "Business priorities translated into a practical AI roadmap",
-      "Tool selection, implementation oversight, and clear ownership",
-      "Team development and responsible use of company data",
-      "Weekly working sessions and monthly performance reporting",
-    ],
-    href: "/fractional-caio",
-    label: "Explore Fractional CAIO Services",
-  },
-  {
     name: "AI Consulting & Roadmaps",
     badge: "A defined starting point",
     model: "Fixed scope · assessment and advisory",
@@ -59,17 +44,14 @@ export default function WaysToWorkSection() {
               </h2>
               <p className="text-paragraph">
                 Get the level of leadership and hands-on support your business
-                needs, from a focused assessment to ongoing ownership of your AI
-                strategy.
+                needs, from a focused assessment to putting the plan into
+                practice.
               </p>
             </div>
             <div className="service-column leadership-offers">
               {offers.map((offer, index) => (
                 <article
-                  className={
-                    "service-item-box product-card leadership-offer" +
-                    (index === 0 ? " flagship-offer" : "")
-                  }
+                  className="service-item-box product-card leadership-offer"
                   key={offer.name}
                 >
                   <div className="product-card-header">

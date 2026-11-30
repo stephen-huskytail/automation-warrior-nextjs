@@ -7,6 +7,9 @@ const nextConfig: NextConfig = {
       ...legacyBlogRedirects,
       // OPS-289: AI Operator Plans is replaced by the AI Agent Teams page.
       { source: "/ai-operator-plans", destination: "/agent-teams", statusCode: 301 },
+      // Fractional CAIO retired (Stephen, 2026-11-30): the page, any slash form and any child path go to AI Consulting in one hop.
+      { source: "/fractional-caio", destination: "/ai-consulting", statusCode: 301 },
+      { source: "/fractional-caio/:path*", destination: "/ai-consulting", statusCode: 301 },
     ];
   },
   images: {

@@ -6,10 +6,6 @@ export const homeFaqItems = [
     a: "We focus on 7–9 figure businesses with established operations and a team to develop. We work with founders, CEOs, and leadership teams that want AI contributing to business performance.",
   },
   {
-    q: "What does a fractional Chief AI Officer do?",
-    a: "A fractional CAIO provides ongoing AI leadership on a part-time basis: setting priorities, guiding tool and investment decisions, overseeing implementation, supporting team adoption, and reporting on results.",
-  },
-  {
     q: "Is this more than a chatbot?",
     a: "Yes. The work starts with your business priorities and extends into operations, workflows, decisions, and team capabilities. Solutions can include existing AI tools, automation, custom agents, and practical training.",
   },
@@ -31,7 +27,7 @@ export const homeFaqItems = [
   },
   {
     q: "How do we start, and what does it cost?",
-    a: "Begin with a free, 30-minute strategy call. A fixed-fee assessment provides a roadmap you keep. From there, choose a scoped implementation project or ongoing fractional CAIO leadership on a monthly retainer.",
+    a: "Begin with a free, 30-minute strategy call. A fixed-fee assessment provides a roadmap you keep. From there, choose a scoped implementation project.",
   },
 ];
 

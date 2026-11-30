@@ -6,7 +6,7 @@ import BookACallForm from "@/components/BookACallForm";
 
 export const metadata = serviceMetadata(
   "Book an AI Strategy Call | Automation Warrior",
-  "Discuss fractional CAIO services and AI consulting for your 7–9 figure business in a free, 30-minute strategy call.",
+  "Discuss AI consulting for your 7–9 figure business in a free, 30-minute strategy call.",
   "/book-a-call",
 );
 
@@ -52,8 +52,8 @@ export default function BookACallPage() {
                 <p className="text-paragraph bac-subtext">
                   A free, 30-minute conversation with Stephen about your
                   business priorities, your team, and your current use of AI.
-                  Explore where AI could help and whether consulting or ongoing
-                  fractional leadership is the right next step.
+                  Explore where AI could help and whether consulting is the right
+                  next step.
                 </p>
 
                 <ul className="bac-checklist">

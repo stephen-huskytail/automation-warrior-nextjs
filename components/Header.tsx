@@ -3,7 +3,6 @@ import { useState, useEffect, useRef } from "react";
 import Image from "next/image";
 import Link from "next/link";
 const links = [
-  { href: "/fractional-caio", label: "Fractional CAIO" },
   { href: "/ai-consulting", label: "AI Consulting" },
   { href: "/agent-teams", label: "AI Agent Teams" },
   { href: "/#results", label: "Results" },

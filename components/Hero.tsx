@@ -24,12 +24,12 @@ const HOME_TRUST = [
 ];
 
 export default function Hero({
-  eyebrow = "Fractional Chief AI Officer & AI Consulting",
+  eyebrow = "AI Consulting & AI Agent Teams",
   title = "Make AI work for your business.",
   paragraph = "We help 7–9 figure businesses put AI to work across operations, teams, and growth. Get the strategy, hands-on implementation, and team development to grow your capacity without adding headcount at every step.",
   trustItems = HOME_TRUST,
-  secondaryHref = "/fractional-caio",
-  secondaryLabel = "Explore Fractional CAIO Services",
+  secondaryHref = "/ai-consulting",
+  secondaryLabel = "Explore AI Consulting",
   primaryHref = BOOK_URL,
   primaryLabel = "Book an AI Strategy Call",
   footnote,

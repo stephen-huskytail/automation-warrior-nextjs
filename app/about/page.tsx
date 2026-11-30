@@ -13,9 +13,9 @@ const BOOK_URL = "/book-a-call";
 
 export const metadata: Metadata = {
   title:
-    "Stephen Gardner — Fractional CAIO & AI Consultant | Automation Warrior",
+    "Stephen Gardner — AI Consultant | Automation Warrior",
   description:
-    "Meet Stephen Gardner: fractional Chief AI Officer and AI consultant for 7–9 figure businesses. Former Google Search team and experienced business operator.",
+    "Meet Stephen Gardner: AI consultant for 7–9 figure businesses. Former Google Search team and experienced business operator.",
   alternates: { canonical: "https://www.automationwarrior.ai/about" },
   openGraph: {
     ...siteSocial,
@@ -34,9 +34,9 @@ const personSchema = {
   name: "Stephen Gardner",
   url: "https://www.automationwarrior.ai/about",
   image: "https://www.automationwarrior.ai/images/stephen-gardner-portrait.png",
-  jobTitle: "AI Consultant & Fractional Chief AI Officer",
+  jobTitle: "AI Consultant",
   description:
-    "Fractional Chief AI Officer and AI consultant for 7–9 figure businesses. Former Google Search team. CMO at The Life Coach School during its growth from $1M to a $50M run rate.",
+    "AI consultant for 7–9 figure businesses. Former Google Search team. CMO at The Life Coach School during its growth from $1M to a $50M run rate.",
   alumniOf: {
     "@type": "CollegeOrUniversity",
     name: "Rochester Institute of Technology",
@@ -44,7 +44,6 @@ const personSchema = {
   knowsAbout: [
     "AI agents",
     "AI agent teams",
-    "fractional Chief AI Officer",
     "AI strategy",
     "business automation",
     "private AI deployment",
@@ -101,7 +100,7 @@ export default function AboutPage() {
                   <div className="about-page-intro">
                     <h1 className="about-page-name">Stephen Gardner</h1>
                     <p className="about-page-title">
-                      Founder &amp; Fractional Chief AI Officer · AI Consultant
+                      Founder &amp; AI Consultant
                       · Las Vegas
                     </p>
                     <div className="about-page-social">
@@ -163,7 +162,7 @@ export default function AboutPage() {
 
                   <h2 className="about-page-section-heading">What I do now</h2>
                   <p className="about-page-text">
-                    I serve as a fractional Chief AI Officer and AI consultant
+                    I serve as an AI consultant
                     for 7–9 figure businesses. I work with leadership teams to
                     decide where AI can create value, guide investment
                     decisions, put solutions into practice, and help their

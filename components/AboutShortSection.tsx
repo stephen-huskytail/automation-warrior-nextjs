@@ -8,7 +8,7 @@ export default function AboutShortSection() {
           <div className="founder-photo">
             <Image
               src="/images/stephen-gardner-portrait.png"
-              alt="Stephen Gardner, founder and fractional Chief AI Officer"
+              alt="Stephen Gardner, founder and AI consultant"
               width={1024}
               height={1536}
               sizes="(max-width: 767px) 90vw, 340px"
@@ -26,7 +26,7 @@ export default function AboutShortSection() {
             </p>
             <p className="text-paragraph">
               Today, he brings that operating experience to 7–9 figure
-              businesses as a fractional Chief AI Officer and AI consultant:
+              businesses as an AI consultant:
               connecting business priorities, practical implementation, and a
               more capable team.
             </p>
