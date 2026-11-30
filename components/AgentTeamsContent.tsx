@@ -12,14 +12,14 @@ const roles = [
 ];
 
 const tiers = [
-  { name: "Starter Team", key: "starter" as const, agents: "5 AI agents", price: "$497/mo", blobPosition: "left" as const },
-  { name: "Scale Team", key: "scale" as const, agents: "20 AI agents", price: "$1,997/mo", blobPosition: "right" as const },
+  { name: "Starter Team", key: "starter" as const, agents: "5 AI agents", price: "$397/mo", blobPosition: "left" as const },
+  { name: "Scale Team", key: "scale" as const, agents: "10 AI agents", price: "$797/mo", blobPosition: "right" as const },
 ];
 
 const rows: Row[] = [
-  { label: "AI agents", starter: "5", scale: "20" },
-  { label: "Monthly price", starter: "$497/mo", scale: "$1,997/mo" },
-  { label: "One-time setup fee", starter: "One month of the tier ($497)", scale: "One month of the tier ($1,997)" },
+  { label: "AI agents", starter: "5", scale: "10" },
+  { label: "Monthly price", starter: "$397/mo", scale: "$797/mo" },
+  { label: "One-time setup fee", starter: "One month of the tier ($397)", scale: "One month of the tier ($797)" },
   { label: "Term", starter: "3-month minimum, then month-to-month", scale: "3-month minimum, then month-to-month" },
   { label: "Support", starter: "Included", scale: "Included" },
   { label: "Training", starter: "Included", scale: "Included" },
@@ -30,6 +30,9 @@ const rows: Row[] = [
   { label: "AI-model agnostic", starter: "Yes", scale: "Yes" },
   { label: "Model deployment", starter: "Cloud/free models only", scale: "Private/local-model setup, hardware and hosting included" },
   { label: "Monthly strategy session", starter: "Not included", scale: "Included" },
+  { label: "Faster server", starter: "Not included", scale: "Included" },
+  { label: "More hard drive storage", starter: "Not included", scale: "Included" },
+  { label: "Increased training and support services", starter: "Not included", scale: "Included" },
 ];
 
 const security = [
@@ -59,14 +62,14 @@ const hiring = [
   {
     label: "Recurring service fee",
     hire: "Hiring costs depend on the role, location and hours",
-    starter: "$497/mo, plus setup and model usage",
-    scale: "$1,997/mo, plus setup and model usage",
+    starter: "$397/mo, plus setup and model usage",
+    scale: "$797/mo, plus setup and model usage",
   },
   {
     label: "What you get",
     hire: "One person",
     starter: "5 AI agents, each with one job",
-    scale: "20 AI agents, each with one job",
+    scale: "10 AI agents, each with one job",
   },
   {
     label: "Best at",
@@ -133,7 +136,7 @@ export default function AgentTeamsContent() {
               <div className="content-box-680">
                 <h2 className="heading-h2">Choose your team</h2>
                 <p className="text-paragraph">
-                  Choose five or twenty agents. The recurring service fee,
+                  Choose five or ten agents. The recurring service fee,
                   one-time setup fee and separate model usage are explained
                   below.
                 </p>
@@ -173,7 +176,7 @@ export default function AgentTeamsContent() {
                 <p className="text-paragraph">
                   <strong>Setup and model usage are separate from the monthly service fee.</strong>{" "}
                   The one-time setup fee is additional to the recurring service
-                  fee; it is $497 for Starter Team or $1,997 for Scale Team. You
+                  fee; it is $397 for Starter Team or $797 for Scale Team. You
                   pay for your own AI model usage (tokens) on your own accounts.
                   Free and open models are available, and the service fee still
                   applies. On the Scale Team, hardware and hosting are included
