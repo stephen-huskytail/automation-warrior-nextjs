@@ -14,11 +14,6 @@ export const metadata: Metadata = {
 
 const helpfulPages = [
   {
-    href: "/fractional-caio",
-    title: "Fractional CAIO",
-    description: "AI leadership for your next stage of growth.",
-  },
-  {
     href: "/ai-consulting",
     title: "AI Consulting",
     description: "A practical plan for your business and your team.",

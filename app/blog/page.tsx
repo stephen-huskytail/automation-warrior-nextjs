@@ -10,7 +10,7 @@ import { blog as posts } from "@/.velite";
 export const metadata: Metadata = {
   title: "AI Leadership & Business Insights | Automation Warrior",
   description:
-    "AI leadership, team capability, and measurable business results for leaders of 7–9 figure businesses. Practical perspectives from Stephen Gardner, fractional CAIO.",
+    "AI leadership, team capability, and measurable business results for leaders of 7–9 figure businesses. Practical perspectives from Stephen Gardner, AI consultant.",
   alternates: { canonical: "https://www.automationwarrior.ai/blog" },
   openGraph: {
     ...siteSocial,

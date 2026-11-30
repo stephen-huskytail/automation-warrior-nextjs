@@ -12,7 +12,7 @@ const teamMembers: {
 }[] = [
   {
     name: "Stephen Gardner",
-    job: "Founder & Fractional CAIO",
+    job: "Founder & AI Consultant",
     image: "/images/stephen-gardner-portrait.png",
     imagePosition: "center 15%",
     linkedin: "https://www.linkedin.com/in/stephengardner76",

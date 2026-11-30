@@ -3,7 +3,7 @@ import { blog } from "@/.velite";
 
 const BASE = "https://www.automationwarrior.ai";
 const paths = [
-  "", "/blog", "/fractional-caio", "/ai-consulting", "/ai-implementation",
+  "", "/blog", "/ai-consulting", "/ai-implementation",
   "/agent-teams", "/about", "/book-a-call",
   "/affiliate-disclosure", "/privacy-policy", "/terms",
 ];

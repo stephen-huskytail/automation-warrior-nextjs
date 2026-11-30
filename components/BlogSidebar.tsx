@@ -103,7 +103,7 @@ export default function BlogSidebar({
         <div className="sidebar-cta-badge">AI Leadership</div>
         <h3 className="sidebar-cta-heading">Make AI work for your business.</h3>
         <p className="sidebar-cta-body">
-          Fractional CAIO and AI consulting for 7–9 figure businesses. Build
+          AI consulting for 7–9 figure businesses. Build
           your strategy, improve operations, and equip your team.
         </p>
         <Link href="/book-a-call" className="sidebar-cta-btn">
@@ -127,8 +127,7 @@ export default function BlogSidebar({
           </div>
         </div>
         <p className="sidebar-author-bio">
-          Former Google Search team. Fractional Chief AI Officer and AI
-          consultant helping 7–9 figure businesses put AI to work.
+          Former Google Search team. AI consultant helping 7–9 figure businesses put AI to work.
         </p>
         <Link href="/about" className="sidebar-author-link">
           Full bio →

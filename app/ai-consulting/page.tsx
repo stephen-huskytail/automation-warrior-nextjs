@@ -74,13 +74,9 @@ const sections = [
       {
         label: "03",
         title: "Choose your next step",
-        text: "Use the roadmap with your own team, bring us in for implementation and training, or continue with ongoing fractional CAIO leadership.",
+        text: "Use the roadmap with your own team, or bring us in for implementation and training.",
       },
     ],
-    link: {
-      href: "/fractional-caio",
-      label: "Explore Ongoing AI Leadership",
-    },
   },
 ];
 const faqs = [

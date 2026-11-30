@@ -10,7 +10,6 @@ const columns: { heading: string; links: { label: string; href: string }[] }[] =
     {
       heading: "Work with Stephen",
       links: [
-        { label: "Fractional CAIO", href: "/fractional-caio" },
         { label: "AI Consulting", href: "/ai-consulting" },
         { label: "Implementation & Training", href: "/ai-implementation" },
         { label: "How it starts", href: "/#how-it-starts" },
@@ -103,7 +102,7 @@ export default function Footer() {
             <div className="footer-bottom">
               <p className="footer-text footer-bottom-text">
                 © {new Date().getFullYear()} Automation Warrior · Las Vegas, NV
-                · Fractional CAIO, AI consulting, and implementation for 7–9
+                · AI consulting and implementation for 7–9
                 figure businesses.
               </p>
             </div>

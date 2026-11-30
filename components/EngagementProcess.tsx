@@ -20,7 +20,7 @@ export default function EngagementProcess() {
         {
           label: "03 / Put it to work",
           title: "Implement, measure, improve",
-          text: "Start with a focused pilot, train the people involved, and compare results with the baseline. Expand through an agreed project or ongoing fractional CAIO engagement.",
+          text: "Start with a focused pilot, train the people involved, and compare results with the baseline. Expand through an agreed project.",
         },
       ]}
       link={{ href: "/book-a-call", label: "Book an AI Strategy Call" }}
