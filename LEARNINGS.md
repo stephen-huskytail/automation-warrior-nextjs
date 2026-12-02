@@ -70,6 +70,7 @@ The historical affiliate-tool rotation is retired with the prior site positionin
 | 2026-11-26 | AI Leadership | ai-leadership-accountability-map-service-teams |
 | 2026-11-28 | Team Capability | ai-team-capability-role-based-workflow-labs |
 | 2026-11-30 | Business Outcomes | ai-service-handoff-scorecard-business-outcomes |
+| 2026-12-02 | AI Governance | ai-governance-boundary-register-service-businesses |
 
 ### Historical Affiliate Rotation
 | Date | Slug |
@@ -191,7 +192,7 @@ The historical affiliate-tool rotation is retired with the prior site positionin
 | n8n-vs-zapier | n8n |
 
 ## Last Run
-- **Date:** 2026-11-30
-- **Category:** Business Outcomes
-- **Slug:** ai-service-handoff-scorecard-business-outcomes
-- **Next category in rotation:** AI Governance
+- **Date:** 2026-12-02
+- **Category:** AI Governance
+- **Slug:** ai-governance-boundary-register-service-businesses
+- **Next category in rotation:** AI Implementation
