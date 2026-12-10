@@ -74,6 +74,7 @@ The historical affiliate-tool rotation is retired with the prior site positionin
 | 2026-12-04 | AI Implementation | ai-implementation-readiness-assessment-service-teams |
 | 2026-12-06 | AI Leadership | ai-leadership-operating-rhythm-service-teams |
 | 2026-12-08 | Team Capability | ai-team-capability-roadmap-service-businesses |
+| 2026-12-10 | Business Outcomes | ai-capacity-planning-service-business-outcomes |
 
 ### Historical Affiliate Rotation
 | Date | Slug |
@@ -195,7 +196,7 @@ The historical affiliate-tool rotation is retired with the prior site positionin
 | n8n-vs-zapier | n8n |
 
 ## Last Run
-- **Date:** 2026-12-08
-- **Category:** Team Capability
-- **Slug:** ai-team-capability-roadmap-service-businesses
-- **Next category in rotation:** Business Outcomes
+- **Date:** 2026-12-10
+- **Category:** Business Outcomes
+- **Slug:** ai-capacity-planning-service-business-outcomes
+- **Next category in rotation:** AI Governance
