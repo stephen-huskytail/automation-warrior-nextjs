@@ -77,6 +77,7 @@ The historical affiliate-tool rotation is retired with the prior site positionin
 | 2026-12-10 | Business Outcomes | ai-capacity-planning-service-business-outcomes |
 | 2026-12-12 | AI Governance | ai-governance-client-data-workflows |
 | 2026-12-14 | AI Implementation | ai-implementation-scope-control-service-workflows |
+| 2026-12-16 | AI Leadership | ai-leadership-decision-escalation-service-teams |
 
 ### Historical Affiliate Rotation
 | Date | Slug |
@@ -198,7 +199,7 @@ The historical affiliate-tool rotation is retired with the prior site positionin
 | n8n-vs-zapier | n8n |
 
 ## Last Run
-- **Date:** 2026-12-14
-- **Category:** AI Implementation
-- **Slug:** ai-implementation-scope-control-service-workflows
-- **Next category in rotation:** AI Leadership
+- **Date:** 2026-12-16
+- **Category:** AI Leadership
+- **Slug:** ai-leadership-decision-escalation-service-teams
+- **Next category in rotation:** Team Capability
