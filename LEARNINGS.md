@@ -81,6 +81,7 @@ The historical affiliate-tool rotation is retired with the prior site positionin
 | 2026-12-18 | Team Capability | ai-team-capability-drills-service-businesses |
 | 2026-12-20 | Business Outcomes | ai-service-delivery-metrics-better-decisions |
 | 2026-12-22 | AI Governance | ai-governance-incident-response-service-businesses |
+| 2026-12-24 | AI Implementation | ai-implementation-handoff-plan-service-teams |
 
 ### Historical Affiliate Rotation
 | Date | Slug |
@@ -202,7 +203,7 @@ The historical affiliate-tool rotation is retired with the prior site positionin
 | n8n-vs-zapier | n8n |
 
 ## Last Run
-- **Date:** 2026-12-22
-- **Category:** AI Governance
-- **Slug:** ai-governance-incident-response-service-businesses
-- **Next category in rotation:** AI Implementation
+- **Date:** 2026-12-24
+- **Category:** AI Implementation
+- **Slug:** ai-implementation-handoff-plan-service-teams
+- **Next category in rotation:** AI Leadership
