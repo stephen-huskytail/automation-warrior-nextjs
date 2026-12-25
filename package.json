@@ -18,7 +18,7 @@
     "@vercel/speed-insights": "^2.0.0",
     "gsap": "^3.14.2",
     "mouse-follower": "^1.1.2",
-    "next": "16.2.1",
+    "next": "16.5.3",
     "react": "19.2.4",
     "react-dom": "19.2.4",
     "rehype-slug": "^6.0.0",
