@@ -105,6 +105,9 @@ export default function Footer() {
                 · AI consulting and implementation for 7–9
                 figure businesses.
               </p>
+              <p className="footer-text footer-bottom-text">
+                A DBA of HuskyTail Digital Marketing, LLC
+              </p>
             </div>
           </div>
         </div>

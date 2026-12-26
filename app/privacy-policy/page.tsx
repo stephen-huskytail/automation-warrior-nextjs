@@ -21,10 +21,11 @@ export default function PrivacyPolicyPage() {
             <div className="padding-global">
               <div className="legal-page-container">
                 <h1 className="legal-page-heading">Privacy Policy</h1>
-                <p className="legal-page-date">Last updated: September 23, 2026</p>
+                <p className="legal-page-date">Last updated: December 26, 2026</p>
 
                 <p className="legal-page-text">
-                  This Privacy Policy describes how Automation Warrior (&quot;we,&quot; &quot;us,&quot; or
+                  This Privacy Policy describes how Automation Warrior, a DBA of HuskyTail Digital
+                  Marketing, LLC (&quot;we,&quot; &quot;us,&quot; or
                   &quot;our&quot;) collects, uses, and shares information when you visit
                   automationwarrior.ai (the &quot;Site&quot;).
                 </p>
