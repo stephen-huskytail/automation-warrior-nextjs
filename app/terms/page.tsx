@@ -20,10 +20,11 @@ export default function TermsPage() {
             <div className="padding-global">
               <div className="legal-page-container">
                 <h1 className="legal-page-heading">Terms of Use</h1>
-                <p className="legal-page-date">Last updated: May 25, 2026</p>
+                <p className="legal-page-date">Last updated: December 26, 2026</p>
 
                 <p className="legal-page-text">
-                  By accessing automationwarrior.ai (the &quot;Site&quot;), you agree to these
+                  By accessing automationwarrior.ai (the &quot;Site&quot;), operated by Automation
+                  Warrior, a DBA of HuskyTail Digital Marketing, LLC, you agree to these
                   Terms of Use. If you do not agree, please do not use the Site.
                 </p>
 
