@@ -1,5 +1,6 @@
 import Image from "next/image";
 import Link from "next/link";
+import CurrentYear from "@/components/CurrentYear";
 
 const PHONE = "702-276-6921";
 const PHONE_TEL = "tel:7022766921";
@@ -101,7 +102,7 @@ export default function Footer() {
             </div>
             <div className="footer-bottom">
               <p className="footer-text footer-bottom-text">
-                © {new Date().getFullYear()} Automation Warrior · Las Vegas, NV
+                © <CurrentYear initial={new Date().getFullYear()} /> Automation Warrior · Las Vegas, NV
                 · AI consulting and implementation for 7–9
                 figure businesses.
               </p>
