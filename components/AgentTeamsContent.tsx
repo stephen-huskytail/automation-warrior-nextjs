@@ -193,8 +193,11 @@ export default function AgentTeamsContent() {
                   minimum term of three 28-day billing periods. After the
                   minimum term, you may cancel by email with 28 days’ written
                   notice (one billing period). Cancellation takes effect 28
-                  days after we receive your notice. There are no refunds for
-                  partial billing periods or for the setup fee.
+                  days after we receive your notice. If you cancel, we do not
+                  refund the setup fee or the unused portion of a 28-day
+                  billing period unless applicable law or your agreement
+                  requires a refund. This does not limit your rights if we fail
+                  to provide the agreed services.
                 </p>
                 <div className="button-group">
                   <a href={BOOK_URL} className="primary-button">
