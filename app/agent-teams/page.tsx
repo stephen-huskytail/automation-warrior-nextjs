@@ -4,7 +4,7 @@ import CtaSection from "@/components/CtaSection";
 import { serviceMetadata } from "@/lib/serviceMetadata";
 export const metadata = serviceMetadata(
   "AI Agent Teams: Starter and Scale | Automation Warrior",
-  "Five or ten AI agents, each with one job, set up for you and supported by our team. Starter Team $397/mo, Scale Team $797/mo.",
+  "Five or ten AI agents, each with one job, set up for you and supported by our team. Starter Team $397/4 weeks, Scale Team $797/4 weeks.",
   "/agent-teams",
 );
 const faqs = [
@@ -22,15 +22,15 @@ const faqs = [
   },
   {
     q: "What is the minimum term, and how do I cancel?",
-    a: "Both teams have a 3-month minimum, then continue month-to-month. After the minimum term, you may cancel with 30 days’ written notice by email. Cancellation takes effect at the end of the billing month in which the 30-day notice period ends. There are no refunds for partial months or for the setup fee. The one-time setup fee is additional to the recurring service fee and equals one month of your tier: $397 for Starter Team or $797 for Scale Team. It is due at signing; your first monthly service charge is due 30 days after setup starts, then on the same date each month. Applicable taxes are extra.",
+    a: "Both teams have a minimum term of three 28-day billing periods. After the minimum term, you may cancel by email with 28 days’ written notice (one billing period). Cancellation takes effect 28 days after we receive your notice. There are no refunds for partial billing periods or for the setup fee. The one-time setup fee is additional to the recurring service fee and equals one billing period of your tier: $397 for Starter Team or $797 for Scale Team. It is due at signing; your first service charge is due 28 days after setup starts, then every 28 days. Applicable taxes are extra.",
   },
   {
     q: "Who pays for the AI models?",
-    a: "You pay your own model providers directly through your own accounts, separately from our service and setup fees. Usage may be priced in tokens or under the provider’s other billing terms. Free and open models are available. On the Scale Team, hardware and hosting are included in the monthly fee.",
+    a: "You pay your own model providers directly through your own accounts, separately from our service and setup fees. Usage may be priced in tokens or under the provider’s other billing terms. Free and open models are available. On the Scale Team, hardware and hosting are included in the service fee.",
   },
   {
     q: "What is the difference between the two teams?",
-    a: "Starter Team has 5 agents and uses cloud/free models only. Scale Team has 10 agents and adds a monthly strategy session and private/local-model deployment: AI running on hardware we set up for you, with local-model setup included. Hardware and hosting are included in the monthly fee. We confirm the deployment scope and responsibilities before setup.",
+    a: "Starter Team has 5 agents and uses cloud/free models only. Scale Team has 10 agents and adds a monthly strategy session and private/local-model deployment: AI running on hardware we set up for you, with local-model setup included. Hardware and hosting are included in the service fee. We confirm the deployment scope and responsibilities before setup.",
   },
 ];
 export default function Page() {
@@ -42,7 +42,7 @@ export default function Page() {
         eyebrow: "AI Agent Teams",
         title: "AI Agent Teams for Your Business",
         paragraph:
-          "A team of AI agents, each with one job, working inside your tools and supported by our team. Choose a Starter Team of 5 agents at $397/mo or a Scale Team of 10 agents at $797/mo. We set up the agreed workflows, train your people, and provide ongoing support.",
+          "A team of AI agents, each with one job, working inside your tools and supported by our team. Choose a Starter Team of 5 agents at $397 every 4 weeks or a Scale Team of 10 agents at $797 every 4 weeks. We set up the agreed workflows, train your people, and provide ongoing support.",
         trustItems: [],
         secondaryHref: "",
       }}

@@ -12,15 +12,15 @@ const roles = [
 ];
 
 const tiers = [
-  { name: "Starter Team", key: "starter" as const, agents: "5 AI agents", price: "$397/mo", blobPosition: "left" as const },
-  { name: "Scale Team", key: "scale" as const, agents: "10 AI agents", price: "$797/mo", blobPosition: "right" as const },
+  { name: "Starter Team", key: "starter" as const, agents: "5 AI agents", price: "$397/4 weeks", blobPosition: "left" as const },
+  { name: "Scale Team", key: "scale" as const, agents: "10 AI agents", price: "$797/4 weeks", blobPosition: "right" as const },
 ];
 
 const rows: Row[] = [
   { label: "AI agents", starter: "5", scale: "10" },
-  { label: "Monthly price", starter: "$397/mo", scale: "$797/mo" },
-  { label: "One-time setup fee", starter: "One month of the tier ($397)", scale: "One month of the tier ($797)" },
-  { label: "Term", starter: "3-month minimum, then month-to-month", scale: "3-month minimum, then month-to-month" },
+  { label: "Service fee (billed every 28 days)", starter: "$397/4 weeks", scale: "$797/4 weeks" },
+  { label: "One-time setup fee", starter: "One billing period of the tier ($397)", scale: "One billing period of the tier ($797)" },
+  { label: "Term", starter: "Minimum of three 28-day billing periods", scale: "Minimum of three 28-day billing periods" },
   { label: "Support", starter: "Included", scale: "Included" },
   { label: "Training", starter: "Included", scale: "Included" },
   { label: "Integration", starter: "Included", scale: "Included" },
@@ -54,7 +54,7 @@ const security = [
   },
   {
     title: "Private/local-model deployment.",
-    text: "Scale Team includes setup of AI running on hardware we set up for you. Hardware and hosting are included in the monthly fee. Starter Team uses cloud/free models only. Running a model locally does not by itself keep all workflow data local: connected tools, support access and activity records also need to be considered. Deployment details are agreed before setup.",
+    text: "Scale Team includes setup of AI running on hardware we set up for you. Hardware and hosting are included in the service fee. Starter Team uses cloud/free models only. Running a model locally does not by itself keep all workflow data local: connected tools, support access and activity records also need to be considered. Deployment details are agreed before setup.",
   },
 ];
 
@@ -62,8 +62,8 @@ const hiring = [
   {
     label: "Recurring service fee",
     hire: "Hiring costs depend on the role, location and hours",
-    starter: "$397/mo, plus setup and model usage",
-    scale: "$797/mo, plus setup and model usage",
+    starter: "$397/4 weeks, plus setup and model usage",
+    scale: "$797/4 weeks, plus setup and model usage",
   },
   {
     label: "What you get",
@@ -174,27 +174,26 @@ export default function AgentTeamsContent() {
               </div>
               <div className="content-box-680 agent-teams-notes">
                 <p className="text-paragraph">
-                  <strong>Setup and model usage are separate from the monthly service fee.</strong>{" "}
+                  <strong>Setup and model usage are separate from the service fee (billed every 28 days).</strong>{" "}
                   The one-time setup fee is additional to the recurring service
                   fee; it is $397 for Starter Team or $797 for Scale Team. You
                   pay for your own AI model usage (tokens) on your own accounts.
                   Free and open models are available, and the service fee still
                   applies. On the Scale Team, hardware and hosting are included
-                  in the monthly service fee.
+                  in the service fee.
                 </p>
                 <p className="text-paragraph">
                   <strong>Billing:</strong> The setup fee is due at signing. Your
-                  first monthly service charge is due 30 days after setup
-                  starts, then on the same date each month. Applicable taxes are
-                  extra.
+                  first service charge is due 28 days after setup starts, then
+                  every 28 days. Applicable taxes are extra.
                 </p>
                 <p className="text-paragraph">
                   <strong>Term and cancellation:</strong> Both teams have a
-                  3-month minimum, then continue month-to-month. After the
-                  minimum term, you may cancel with 30 days’ written notice by
-                  email. Cancellation takes effect at the end of the billing
-                  month in which the 30-day notice period ends. There are no
-                  refunds for partial months or for the setup fee.
+                  minimum term of three 28-day billing periods. After the
+                  minimum term, you may cancel by email with 28 days’ written
+                  notice (one billing period). Cancellation takes effect 28
+                  days after we receive your notice. There are no refunds for
+                  partial billing periods or for the setup fee.
                 </p>
                 <div className="button-group">
                   <a href={BOOK_URL} className="primary-button">

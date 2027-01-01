@@ -191,9 +191,9 @@ export default function AboutPage() {
                       quality, capacity, and business impact.
                     </li>
                     <li>
-                      <strong>Earn it monthly.</strong> Engagements run month to
-                      month. I&apos;d rather be re-hired every month than locked
-                      in.
+                      <strong>Earn it every billing period.</strong> No long-term
+                      lock-in beyond the stated minimum. I&apos;d rather be
+                      re-hired each billing period than locked in.
                     </li>
                   </ul>
 
