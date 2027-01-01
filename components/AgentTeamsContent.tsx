@@ -183,9 +183,10 @@ export default function AgentTeamsContent() {
                   in the service fee.
                 </p>
                 <p className="text-paragraph">
-                  <strong>Billing:</strong> The setup fee is due at signing. Your
-                  first service charge is due 28 days after setup starts, then
-                  every 28 days. Applicable taxes are extra.
+                  <strong>Billing:</strong> At signing you pay the one-time setup fee
+                  plus your first 4 weeks of service, in advance. After that,
+                  service is billed in advance every 4 weeks (28 days).
+                  Applicable taxes are extra.
                 </p>
                 <p className="text-paragraph">
                   <strong>Term and cancellation:</strong> Both teams have a

@@ -22,7 +22,7 @@ const faqs = [
   },
   {
     q: "What is the minimum term, and how do I cancel?",
-    a: "Both teams have a minimum term of three 28-day billing periods. After the minimum term, you may cancel by email with 28 days’ written notice (one billing period). Cancellation takes effect 28 days after we receive your notice. There are no refunds for partial billing periods or for the setup fee. The one-time setup fee is additional to the recurring service fee and equals one billing period of your tier: $397 for Starter Team or $797 for Scale Team. It is due at signing; your first service charge is due 28 days after setup starts, then every 28 days. Applicable taxes are extra.",
+    a: "Both teams have a minimum term of three 28-day billing periods. After the minimum term, you may cancel by email with 28 days’ written notice (one billing period). Cancellation takes effect 28 days after we receive your notice. There are no refunds for partial billing periods or for the setup fee. The one-time setup fee is additional to the recurring service fee and equals one billing period of your tier: $397 for Starter Team or $797 for Scale Team. Billing: At signing you pay the one-time setup fee plus your first 4 weeks of service, in advance. After that, service is billed in advance every 4 weeks (28 days). Applicable taxes are extra.",
   },
   {
     q: "Who pays for the AI models?",
